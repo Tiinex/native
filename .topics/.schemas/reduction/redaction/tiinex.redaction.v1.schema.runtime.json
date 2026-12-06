@@ -2022,10 +2022,10 @@
         "schemaId": "tiinex.reduction.v1",
         "source": {
           "repository": "Tiinex/docs",
-          "commit": "",
+          "commit": "34c90267cda510ee74c24970167a36453278e490",
           "path": ".topics/.schemas/reduction/tiinex.reduction.v1.schema.md",
-          "publicationState": "qualified-local-unpublished",
-          "snapshotCompleteness": "exact-local-docs-snapshot"
+          "publicationState": "published-immutable-canonical",
+          "snapshotCompleteness": "exact-canonical-docs-snapshot"
         },
         "parentSchemaId": "tiinex.root.v1",
         "parentSourceCandidates": [
@@ -2051,7 +2051,7 @@
           {
             "provider": "github",
             "repository": "Tiinex/docs",
-            "commit": "",
+            "commit": "34c90267cda510ee74c24970167a36453278e490",
             "path": ".topics/.schemas/reduction/tiinex.reduction.v1.schema.md"
           }
         ]
