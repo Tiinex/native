@@ -55,7 +55,10 @@ test('canonical Workspace base remains minimal and versioned as the first stable
 
 test('process scaffold encodes typed Process topology best practice', async () => {
   const scaffold = await readFile(path.join(root, 'workspace/capabilities/tiinex-workspace-process-scaffold.trace.md'), 'utf8');
-  assert.match(scaffold, /Root Type: use `tiinex\.topic\.v1`/);
+  assert.match(scaffold, /Root Type: use `tiinex\.process\.v1`/);
+  assert.doesNotMatch(scaffold, /Root Type: use `tiinex\.topic\.v1`/);
+  assert.match(scaffold, /Historical Topic-based roots remain readable/);
+  assert.match(scaffold, /genuinely atomic Process may remain one Process artifact/);
   assert.match(scaffold, /Executable Position Type: durable independently followable Process positions use `tiinex\.transition\.definition\.v1`/);
   assert.match(scaffold, /use `tiinex\.relation\.v1` only when the relation instance itself deserves artifact ownership/);
   assert.match(scaffold, /Authoring Fail-Closed:/);

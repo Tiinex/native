@@ -2,10 +2,10 @@
   "schema": "tiinex.site.schema-runtime-projection.v1",
   "generator": "schema-runtime-projection-v2-schema-pack",
   "schemaId": "tiinex.reduction.v1",
-  "sourceChecksum": "b8ae2880bee5901abf5dfc59818539cfd36273501178efb480630cc3c60e561f",
-  "sourceBlobSha": "b22d1a9d000682102445465cacd41873ae34e088",
-  "sourceBytes": 16824,
-  "bindingChecksum": "b8ae2880bee5901abf5dfc59818539cfd36273501178efb480630cc3c60e561f",
+  "sourceChecksum": "11c8d9bd5e1e54ec013c9794970fc17b95e4de850cb26e1248c5fa91e1c2c2b2",
+  "sourceBlobSha": "74715c448cc88b60596f2b489d09524b6853cc56",
+  "sourceBytes": 17933,
+  "bindingChecksum": "11c8d9bd5e1e54ec013c9794970fc17b95e4de850cb26e1248c5fa91e1c2c2b2",
   "validationContract": {
     "schema": "tiinex.portable.compiled-schema-contract-chain.v1",
     "schemaId": "tiinex.reduction.v1",
@@ -1612,10 +1612,10 @@
         "schemaId": "tiinex.reduction.v1",
         "source": {
           "repository": "Tiinex/docs",
-          "commit": "e33bd7ebea209203f8ea41e966ec7b51d1c27f1c",
+          "commit": "",
           "path": ".topics/.schemas/reduction/tiinex.reduction.v1.schema.md",
-          "publicationState": "published-immutable-canonical",
-          "snapshotCompleteness": "exact-canonical-docs-snapshot"
+          "publicationState": "qualified-local-unpublished",
+          "snapshotCompleteness": "exact-local-docs-snapshot"
         },
         "parentSchemaId": "tiinex.root.v1",
         "parentSourceCandidates": [
@@ -1687,41 +1687,15 @@
     "supplementalRequiredFields": [],
     "requiredShape": [
       {
-        "id": "unknown#artifact-creation/Template Body/required-shape/270",
-        "sourceSchemaId": "",
-        "group": "Template Body",
-        "category": "Required Shape",
-        "line": 270,
-        "sourceText": "first heading uses `# {{summary}}`",
-        "primitive": {
-          "kind": "body-title-summary",
-          "input": "Summary"
-        }
-      },
-      {
-        "id": "unknown#artifact-creation/Template Body/required-shape/271",
-        "sourceSchemaId": "",
-        "group": "Template Body",
-        "category": "Required Shape",
-        "line": 271,
-        "sourceText": "`## Source Context` section",
-        "primitive": {
-          "kind": "section-body",
-          "section": "Source Context",
-          "input": "Source Context"
-        }
-      },
-      {
         "id": "unknown#artifact-creation/Template Body/required-shape/272",
         "sourceSchemaId": "",
         "group": "Template Body",
         "category": "Required Shape",
         "line": 272,
-        "sourceText": "`## Carry-Forward State` section",
+        "sourceText": "first heading uses `# {{summary}}`",
         "primitive": {
-          "kind": "section-body",
-          "section": "Carry-Forward State",
-          "input": "Carry-Forward State"
+          "kind": "body-title-summary",
+          "input": "Summary"
         }
       },
       {
@@ -1730,11 +1704,11 @@
         "group": "Template Body",
         "category": "Required Shape",
         "line": 273,
-        "sourceText": "`## Loss And Uncertainty` section",
+        "sourceText": "`## Source Context` section",
         "primitive": {
           "kind": "section-body",
-          "section": "Loss And Uncertainty",
-          "input": "Loss And Uncertainty"
+          "section": "Source Context",
+          "input": "Source Context"
         }
       },
       {
@@ -1743,6 +1717,32 @@
         "group": "Template Body",
         "category": "Required Shape",
         "line": 274,
+        "sourceText": "`## Carry-Forward State` section",
+        "primitive": {
+          "kind": "section-body",
+          "section": "Carry-Forward State",
+          "input": "Carry-Forward State"
+        }
+      },
+      {
+        "id": "unknown#artifact-creation/Template Body/required-shape/275",
+        "sourceSchemaId": "",
+        "group": "Template Body",
+        "category": "Required Shape",
+        "line": 275,
+        "sourceText": "`## Loss And Uncertainty` section",
+        "primitive": {
+          "kind": "section-body",
+          "section": "Loss And Uncertainty",
+          "input": "Loss And Uncertainty"
+        }
+      },
+      {
+        "id": "unknown#artifact-creation/Template Body/required-shape/276",
+        "sourceSchemaId": "",
+        "group": "Template Body",
+        "category": "Required Shape",
+        "line": 276,
         "sourceText": "`## Validation` section",
         "primitive": {
           "kind": "section-body",

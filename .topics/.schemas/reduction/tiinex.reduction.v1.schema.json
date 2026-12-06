@@ -5,21 +5,21 @@
   "module": "./tiinex.reduction.v1.schema.js",
   "snapshot": "schema-pack:tiinex.reduction.v1",
   "canonicalUri": "tiinex://schemas/reduction/tiinex.reduction.v1",
-  "permalink": "https://github.com/Tiinex/docs/blob/e33bd7ebea209203f8ea41e966ec7b51d1c27f1c/.topics/.schemas/reduction/tiinex.reduction.v1.schema.md",
-  "rawUrl": "https://raw.githubusercontent.com/Tiinex/docs/e33bd7ebea209203f8ea41e966ec7b51d1c27f1c/.topics/.schemas/reduction/tiinex.reduction.v1.schema.md",
+  "permalink": "",
+  "rawUrl": "",
   "sourcePath": ".topics/.schemas/reduction/tiinex.reduction.v1.schema.md",
   "sourceRepository": "Tiinex/docs",
-  "sourceCommit": "e33bd7ebea209203f8ea41e966ec7b51d1c27f1c",
-  "sourceBlobSha": "b22d1a9d000682102445465cacd41873ae34e088",
-  "originId": "tiinex-docs-e33bd7eb",
+  "sourceCommit": "",
+  "sourceBlobSha": "74715c448cc88b60596f2b489d09524b6853cc56",
+  "originId": "tiinex-docs-local",
   "originTrustRole": "canonical-core",
   "checksum": {
     "algorithm": "sha256",
-    "value": "b8ae2880bee5901abf5dfc59818539cfd36273501178efb480630cc3c60e561f"
+    "value": "11c8d9bd5e1e54ec013c9794970fc17b95e4de850cb26e1248c5fa91e1c2c2b2"
   },
   "capabilityContract": "tiinex.schema.module.v1",
-  "snapshotCompleteness": "exact-canonical-docs-snapshot",
-  "publicationState": "published-immutable-canonical",
-  "schemaReferencePublicationState": "published-immutable-canonical",
+  "snapshotCompleteness": "exact-local-docs-snapshot",
+  "publicationState": "qualified-local-unpublished",
+  "schemaReferencePublicationState": "qualified-local-unpublished",
   "bindingVersion": "tiinex.web.schema-binding.v1"
 }

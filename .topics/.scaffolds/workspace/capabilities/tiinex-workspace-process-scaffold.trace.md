@@ -51,7 +51,7 @@
 ## Process Decomposition Convention
 
 - Atomic Process: one process-definition artifact is sufficient only when the reusable process is genuinely atomic at the durable level and separate steps would add no useful execution, recovery, branching, evidence, or handoff boundary.
-- Root Type: use `tiinex.topic.v1` for reusable Process identity/root semantics while Topic truthfully owns the process purpose, scope, applicability framing and interpretation boundary; do not invent a dedicated Process-root schema merely for naming aesthetics.
+- Root Type: use `tiinex.process.v1` when the main semantic job is a reusable Process definition; follow the [Process schema](https://github.com/Tiinex/docs/blob/e33bd7ebea209203f8ea41e966ec7b51d1c27f1c/.topics/.schemas/process/tiinex.process.v1.schema.md) for identity, applicability and topology boundaries. A genuinely atomic Process may remain one Process artifact. Topic owns explanatory or exploratory material, not current Process-root identity. Historical Topic-based roots remain readable; a separately qualified maintenance/migration decision is needed before changing them.
 - Executable Position Type: durable independently followable Process positions use `tiinex.transition.definition.v1` rather than generic child Topics when the artifact's main job is to define a reusable bounded transformation/step.
 - Topology Edge Type: use typed relation semantics for durable branch, loop, return, composition or sub-process edges without weakening `Parent`. Prefer Transition Definition `Relation Effects` when the edge is local to the transition and has no independent lifecycle/provenance value; use `tiinex.relation.v1` only when the relation instance itself deserves artifact ownership and the active authoring path can qualify it.
 - Supporting Topic Boundary: explanatory/supporting Topics remain valid inside a Process directory when their primary meaning is genuinely topical/documentary rather than an executable position disguised as a Topic.
@@ -102,4 +102,4 @@
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value: 9jrbId6K8lnTnIMIX31OkCES9Uu9EG6hcLMXkRysFX4
+  - Value: bbrcQPyBovaUBSfg5HjcU9VP96gyZ4a0jcB8IAS75RM
