@@ -11,6 +11,7 @@ const requiredHandles = new Set([
   'tiinex.native.workspace-work.v1',
   'tiinex.native.workspace-entry.v1',
   'tiinex.native.workspace-process.v1',
+  'tiinex.native.workspace-role.v1',
   'tiinex.native.workspace-reduction.v1',
   'tiinex.native.workspace-schema-authority.v1',
   'tiinex.native.workspace-organization.v1',

@@ -1,0 +1,38 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { readFile, readdir } from 'node:fs/promises';
+import { canonicalC14nV2SelfState } from '@tiinex/core/integrity/integrity.c14nV2.js';
+import { parseScaffoldArtifact } from '@tiinex/core/scaffolds/scaffold.parse.js';
+import { projectCompositeScaffoldPlan } from '@tiinex/core/scaffolds/scaffold.compose.js';
+const root=fileURLToPath(new URL('../',import.meta.url));
+const read=rel=>readFile(path.join(root,rel),'utf8');
+
+test('Cultivate Knowledge is a provider-neutral qualified Session Entry, not a holder assignment',async()=>{
+  const text=await read('.topics/.entries/what/knowledge-cultivation/001-cultivate-knowledge-entry.trace.md');
+  assert.equal(canonicalC14nV2SelfState(text).state,'verified');
+  assert.match(text,/Current Schema: \[tiinex\.entry\.session\.v1\]/);
+  assert.match(text,/Canonical Identifier: tiinex\.core\.entry\.cultivate-knowledge\.v1/);
+  assert.match(text,/Role Development And Maintenance Process and Workspace Role Root Scaffold/);
+  assert.match(text,/connector availability is not authorization/i);
+  assert.match(text,/do not merge by label/i);
+});
+test('Role Development And Maintenance separates root and four independently useful typed positions',async()=>{
+  const dir='.topics/.processes/role-development-and-maintenance';
+  const files=(await readdir(path.join(root,dir))).filter(f=>f.endsWith('.trace.md'));
+  assert.equal(files.length,5);
+  for(const file of files) {
+    const text=await read(`${dir}/${file}`);
+    assert.equal(canonicalC14nV2SelfState(text).state,'verified');
+    assert.match(text,file==='001-role-development-and-maintenance.trace.md'?/Current Schema: \[tiinex\.process\.v1\]/:/Current Schema: \[tiinex\.transition\.definition\.v1\]/);
+  }
+});
+test('minimal Role scaffold composes with existing organization roles root without generating a Role',async()=>{
+  const dir='.topics/.scaffolds/workspace/capabilities';
+  const role=parseScaffoldArtifact(await read(`${dir}/tiinex-workspace-role-scaffold.trace.md`));
+  const organization=parseScaffoldArtifact(await read(`${dir}/tiinex-organization-workspace-scaffold.trace.md`));
+  assert.equal(role.status,'qualified');assert.equal(role.entries.length,1);assert.equal(role.entries[0].path,'.topics/roles');assert.equal(role.generationBindings.length,0);
+  const result=projectCompositeScaffoldPlan({parsedScaffolds:[role,organization],targetBound:true,existingEntries:[{path:'.topics/roles',kind:'directory'}]});
+  assert.equal(result.status,'ready',JSON.stringify(result.findings));assert.equal(result.actions.filter(a=>a.path==='.topics/roles').length,1);assert.equal(result.actions.find(a=>a.path==='.topics/roles').action,'preserve');assert.equal(result.mutationPerformed,false);
+});
