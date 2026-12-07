@@ -24,3 +24,7 @@ Current Native content is discovered from qualified `.topics` material through T
 - bootstrap command after repository/package qualification: `npm run publish:bootstrap`
 
 Publication remains separate from source readiness and technical qualification.
+
+## Integration test composition
+
+Native integration tests require the Core capability surface exercised by the tests. CI and npm publication check out a compatible, immutable Core source revision alongside Native and explicitly select it through `TIINEX_CORE_ROOT`; this is test material, not a requirement to publish Core first. The ordinary installed Core dev dependency is the exact published package used for the release helper. A local checkout may run `npm test` with its sibling Core or explicitly set `TIINEX_CORE_ROOT` to a compatible checkout. An explicitly supplied but unavailable Core root is an error, never a silent fallback. The selected source revision needs updating only when the integration contract actually changes; do not make test fixtures depend on incidental new Native content in Core CI.

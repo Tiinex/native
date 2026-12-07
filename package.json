@@ -33,7 +33,7 @@
     "release:publish": "node tools/release.mjs publish"
   },
   "devDependencies": {
-    "@tiinex/core": "0.1.1"
+    "@tiinex/core": "0.63.0"
   },
   "publishConfig": {
     "access": "public"

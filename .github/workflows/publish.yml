@@ -13,17 +13,32 @@ jobs:
     if: vars.TIINEX_ENABLE_NPM_PUBLISH == 'true' && github.ref == 'refs/heads/master' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     environment: npm
+    defaults:
+      run:
+        working-directory: native
     timeout-minutes: 25
     permissions:
       contents: read
       id-token: write
     env:
+      TIINEX_CORE_ROOT: ${{ github.workspace }}/core
       TIINEX_ENABLE_NPM_PUBLISH: ${{ vars.TIINEX_ENABLE_NPM_PUBLISH }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
+          path: native
           fetch-depth: 0
           ref: ${{ github.sha }}
+          persist-credentials: false
+      # Native integration tests exercise explicit compatible Core source, not
+      # an implicit sibling or the older registry release helper. Core CI also
+      # uses a pinned content checkout; no dependency on a not-yet-published version.
+      - name: Checkout qualified Core integration-test source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Tiinex/core
+          ref: 8cbb810a11d8bbf466460c207a259bd33183df43
+          path: core
           persist-credentials: false
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:

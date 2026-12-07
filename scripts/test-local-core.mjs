@@ -24,6 +24,9 @@ try {
   local = pkg?.name === '@tiinex/core';
 } catch {}
 
+if (!local && process.env.TIINEX_CORE_ROOT) {
+  throw new Error(`tiinex.native-test.explicit-core-unavailable:${LOCAL_CORE}`);
+}
 if (!local) {
   console.log('Tiinex Native tests: sibling/local Core unavailable; using the already installed @tiinex/core dependency.');
   await run(process.execPath, ['--test', 'test/*.test.mjs']);
