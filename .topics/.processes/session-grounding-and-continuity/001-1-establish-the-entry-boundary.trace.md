@@ -105,8 +105,8 @@ The session can name the bounded entry surface and the authority it does and doe
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-session-grounding-and-continuity-process.trace.md](001-session-grounding-and-continuity-process.trace.md)
-  - Value: m0k0cDVCbhTUetSiKSbaVBy6rHMZSWYsYfoQBmGtXRY
+  - Value: FAJB1flywzJACwGBnPnRBej84uDJt-o6MdVigxV79eM
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:L1VeL7vTh0capBHplscmGWRtTohw5bC9FZCxVUd0b58
+  - Value:u34mLboKygDGYrRzH9daRcsxb1stMjaPj5XeEFhzuaQ

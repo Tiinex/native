@@ -10,9 +10,10 @@
 - Current
   - Current Schema: [tiinex.transition.definition.v1](https://github.com/Tiinex/docs/blob/302506f90537dc23d6f88ad0bd0bb9c97c6cf9f6/.topics/.schemas/transition/definition/tiinex.transition.definition.v1.schema.md)
   - Created At: 2026-12-07 00:58:54
-  - Authors: Anchor (ChatGPT)
-  - Summary: Design Role Boundary
-  - Status: ready/local
+  - Authors: Anchor (local review candidate)
+  - Why: Role definition convention for every organization where holistic ownership is actually supported.
+  - Summary: Role definition convention for every organization where holistic ownership is actually supported.
+  - Status: draft/local
 
 ---
 
@@ -84,7 +85,7 @@
 
 ### Procedure
 
-Read the exact current Party Role schema and companion, Role Root Scaffold and any governing source. Describe identity, in/out of scope, what the role may do and what it does not authorize, dependencies and communication preferences only where useful. Keep holder state separate. Select canonical assignment modes only when authoritative source actually supports them; if no positive modes are justified and the current schema cannot represent that, preserve descriptive knowledge without operational assignment. Distinguish design from actual authority; never infer or self-assign a role.
+Read the exact current Party Role schema and companion, Role Root Scaffold and any governing source. Describe identity, in/out of scope, what the role may do and what it does not authorize, dependencies and communication preferences only where useful. Keep holder state separate. Select canonical assignment modes only when authoritative source actually supports them; if no positive modes are justified and the current schema cannot represent that, preserve descriptive knowledge without operational assignment. Distinguish design from actual authority; never infer or self-assign a role. When the source establishes holistic responsibility for a domain, Role catalog or Process landscape, define responsibility for discovering, initiating and dispositioning material improvements during ordinary work, within the qualified mandate and applicable Process, rather than only at transfer or host limits. Specify which problem the Role owns and how it finds the responsible artifact/domain and execution capacity; distinguish problem ownership, execution, acceptance and actual holder. A Role with direct mandate initiates controlled owner-local improvement; one without it may initiate source-backed feedback or a proposal to the qualified owner, including across organization boundaries. Define the follow-up responsibility and unresolved path without fabricating a recipient, authority, transfer or acceptance. Apply this to ordinary domain problems as well as improvements to Role or Process definitions; do not grant broad scope simply to make the convention universal.
 
 ### Completion Signal
 
@@ -100,4 +101,4 @@ A source-backed candidate boundary, supported mode basis or explicit blocker, wi
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value: XRHoa_LtWxNK-B3lejbDLMeIQebllnQJPNcZsSBgqUc
+  - Value: pneh4nSpZyWSgk6fCIqlIcsPHNsMVnQxWrD7h3JRlZk

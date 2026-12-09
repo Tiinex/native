@@ -102,8 +102,8 @@
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-2-1-qualify-required-material-and-applicable-guidance.trace.md](001-2-1-qualify-required-material-and-applicable-guidance.trace.md)
-  - Value: Wx7Qj6fEyJcSMdeoOQmc06-bLXK9RXEvNOYa5ufR3r4
+  - Value: 9bJAWnrqJt7t81oArLAkDIeErqaH2Sl9fIUhkCW79HY
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:dbSLFAS5BjDxoLtqgYLBz8fkuLCGqx0RKy0oWZt8uzA
+  - Value:f9pIEPMMtknQSLDNdwtm7ViZ97D5duzDf80V4tITtPs

@@ -25,7 +25,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: Tiinex/core
-          ref: 8cbb810a11d8bbf466460c207a259bd33183df43
+          ref: bf7b7689282a947acb970cc5e39841558cde5384
           path: core
           persist-credentials: false
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38

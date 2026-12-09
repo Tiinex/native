@@ -2,12 +2,12 @@
 
 - Envelope Schema: [tiinex.root.v1](https://github.com/Tiinex/docs/blob/302506f90537dc23d6f88ad0bd0bb9c97c6cf9f6/.topics/.schemas/tiinex.root.v1.schema.md)
 - Current
-  - Current Schema: [tiinex.topic.v1](https://github.com/Tiinex/docs/blob/302506f90537dc23d6f88ad0bd0bb9c97c6cf9f6/.topics/.schemas/core/topic/tiinex.topic.v1.schema.md)
+  - Current Schema: [tiinex.topic.v1](https://github.com/Tiinex/docs/blob/e33bd7ebea209203f8ea41e966ec7b51d1c27f1c/.topics/.schemas/core/topic/tiinex.topic.v1.schema.md)
   - Created At: 2026-10-04 01:16:19
-  - Authors: Anchor
-  - Why: Give reusable portable process content a self-contained Native home without requiring Business or a host-specific domain.
+  - Authors: Anchor (local migration candidate)
+  - Why: Explicit candidate migration to current Topic schema; preserve subject, identity, body and ancestry; historical original preserved for owner review.
   - Summary: Native-local catalog root for portable first-party process definitions.
-  - Status: ready/local
+  - Status: draft/local
 
 ---
 
@@ -35,4 +35,4 @@ Process placement does not make a process applicable. Applicability must be sele
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value: 4sXFJ8LIvsuQW-MiuDFyV-2KSjZqq0NoZB7ItKiiIKc
+  - Value: yubNiH_w0Pyx4G46Pw0XBZYa1O2NonHZAZBcpM9JmQ4

@@ -1,13 +1,13 @@
 # Continuity Context
 
-- Envelope Schema: [tiinex.root.v1](https://github.com/Tiinex/docs/blob/8145c280093dff5d0b67db2aa72d5f5c12b6c7cb/.topics/.schemas/tiinex.root.v1.schema.md)
+- Envelope Schema: [tiinex.root.v1](https://github.com/Tiinex/docs/blob/302506f90537dc23d6f88ad0bd0bb9c97c6cf9f6/.topics/.schemas/tiinex.root.v1.schema.md)
 - Current
   - Current Schema: [tiinex.entry.session.v1](https://github.com/Tiinex/docs/blob/302506f90537dc23d6f88ad0bd0bb9c97c6cf9f6/.topics/.schemas/entry/session/tiinex.entry.session.v1.schema.md)
   - Created At: 2026-10-01 19:51:41
-  - Authors: Anchor; Axiom
-  - Why: Provide the first-party Start Session Entry from the Native reusable Entry catalog while preserving its established canonical identifier.
-  - Summary: First-party Native Entry for establishing an initial qualified working orientation.
-  - Status: active/local
+  - Authors: Anchor (local review candidate)
+  - Why: Portable ownership discovery entry for sessions without assigned roles; no automatic applicability or write authority.
+  - Summary: Portable ownership discovery entry for sessions without assigned roles; no automatic applicability or write authority.
+  - Status: draft/local
 
 ---
 
@@ -44,7 +44,7 @@
 
 ## Entry Method
 
-- Method: establish the initial working context, identify what appears current and what remains uncertain, then present the most relevant immediate context before substantive work
+- Method: establish the initial working context, identify what appears current and what remains uncertain, then present the most relevant immediate context before substantive work. For a material problem or proposed change, recover the natural problem owner and the applicable work boundary before choosing how to solve it. If the owner lies outside the session mandate, use bounded investigation and actionable feedback or a proposal rather than assuming ownership; unresolved ownership remains explicit. Reassess on a meaningful change of work, not on every minor action
 - Readiness Boundary: the receiving session can operate within its selected Role boundary without relying on an obvious unresolved contradiction about current context or authority
 
 ## Presentation And Interaction
@@ -71,4 +71,4 @@
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value: Fd91XGQisVJN6H9qMpWLOzCvMXp1IamFu2ykYfhPXS8
+  - Value: US30Fyl9J-y1I9UV_M02Qtm4rtSeBsYDpMpbwFvTlbo

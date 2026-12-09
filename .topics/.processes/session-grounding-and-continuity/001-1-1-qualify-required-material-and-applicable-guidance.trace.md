@@ -105,8 +105,8 @@ Required grounding material and applicable portable guidance are identified thro
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-1-establish-the-entry-boundary.trace.md](001-1-establish-the-entry-boundary.trace.md)
-  - Value: L1VeL7vTh0capBHplscmGWRtTohw5bC9FZCxVUd0b58
+  - Value: u34mLboKygDGYrRzH9daRcsxb1stMjaPj5XeEFhzuaQ
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:wBsIRS-PcAgu0TWelqzv9VinHFmQMslbeUvhNHT1BuI
+  - Value:ovjL3vld_DxLW6tTeg4viRR8aMbpT8f6lKQJDcW0rSQ

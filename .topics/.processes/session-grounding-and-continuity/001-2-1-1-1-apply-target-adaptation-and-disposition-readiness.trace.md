@@ -10,10 +10,10 @@
 - Current
   - Current Schema: [tiinex.transition.definition.v1](https://github.com/Tiinex/docs/blob/302506f90537dc23d6f88ad0bd0bb9c97c6cf9f6/.topics/.schemas/transition/definition/tiinex.transition.definition.v1.schema.md)
   - Created At: 2026-10-05 20:29:00
-  - Authors: Anchor
-  - Why: Host capabilities constrain or augment execution but do not redefine portable Entry, Handoff, Role, Task or remote-write authority.
+  - Authors: Anchor (local review candidate)
+  - Why: Clarify the actual local working location when bounded local work is qualified; preserve source and authority boundaries.
   - Summary: Compose environment Target/Interop adaptation only after portable meaning is grounded, then state the smallest truthful readiness level without collapsing authority layers.
-  - Status: ready/local
+  - Status: draft/local
 
 ---
 
@@ -90,6 +90,10 @@
   - Output Binding: grounding readiness disposition
   - Placement Intent: no-materialization
 
+## Examples
+
+**Actual local work location.** When the next bounded action involves creating or revising reusable local material and local writes are permitted, identify the actual writable working location in the readiness disposition. Reuse an already appropriate working root; a new provisional root is only an option, not a second documentation area. Separate qualified source copies, the real working result and disposable test material by their intended recovery roles. Choose or qualify a Workspace identity only within the established ownership boundary, and preserve the original source identity. A working directory, byte copy or available initialization mechanism is not itself a Role assignment, Process invocation or permission to revise a carried/canonical source. If a location or write capability is unavailable, state that concrete limit and keep any result honestly bounded.
+
 ## Interpretation Limits
 
 - Does Not Prove: acceptance, completion, remote mutation authority or universal host capability
@@ -102,8 +106,8 @@
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-2-1-1-resolve-carried-sources-before-recovery.trace.md](001-2-1-1-resolve-carried-sources-before-recovery.trace.md)
-  - Value: dbSLFAS5BjDxoLtqgYLBz8fkuLCGqx0RKy0oWZt8uzA
+  - Value: f9pIEPMMtknQSLDNdwtm7ViZ97D5duzDf80V4tITtPs
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:_-Tvp-tM7OyN4ao4fPytj2Hk9a3GlSkYJ96WfK_hwGk
+  - Value: Z9ELhe3r2eKRfFsH6DPs-5_Wms2h74bFYoAddM_F2SE

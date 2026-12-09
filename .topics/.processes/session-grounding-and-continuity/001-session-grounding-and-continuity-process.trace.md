@@ -2,7 +2,7 @@
 
 - Envelope Schema: [tiinex.root.v1](https://github.com/Tiinex/docs/blob/302506f90537dc23d6f88ad0bd0bb9c97c6cf9f6/.topics/.schemas/tiinex.root.v1.schema.md)
 - Parent
-  - Parent Schema: [tiinex.topic.v1](https://github.com/Tiinex/docs/blob/302506f90537dc23d6f88ad0bd0bb9c97c6cf9f6/.topics/.schemas/core/topic/tiinex.topic.v1.schema.md)
+  - Parent Schema: [tiinex.topic.v1](https://github.com/Tiinex/docs/blob/e33bd7ebea209203f8ea41e966ec7b51d1c27f1c/.topics/.schemas/core/topic/tiinex.topic.v1.schema.md)
   - Created At: 2026-10-04 01:16:19
   - Trace: [001-processes.trace.md](../001-processes.trace.md)
   - Origin:
@@ -10,10 +10,10 @@
 - Current
   - Current Schema: [tiinex.process.v1](https://github.com/Tiinex/docs/blob/2262a1c4b35e887d116d0d01a864074a9f1641c2/.topics/.schemas/process/tiinex.process.v1.schema.md)
   - Created At: 2026-10-04 19:50:00
-  - Authors: Anchor; Sigma
-  - Why: Let cold, resumed, or transferring Tiinex consumers ground and preserve bounded work without hidden conversational state, recipient-kind exceptions, or provider-specific improvisation.
-  - Summary: Portable process for bounded session grounding, source preference, recipient transfer, artifact-first handoff, host adaptation, and checkpoint continuity.
-  - Status: ready/local
+  - Authors: Anchor (local review candidate)
+  - Why: Portable all-domain work ownership and improvement routing, independent of organization or named Role.
+  - Summary: Portable all-domain work ownership and improvement routing, independent of organization or named Role.
+  - Status: draft/local
 
 ---
 
@@ -74,7 +74,7 @@ Applicability must be explicit. A Session Entry, controlling work/context artifa
 3. **Ground the applicable process explicitly.** Do not infer process applicability from process inventory or directory proximity.
 4. **Prefer carried qualified material.** Resolve required material from the carried Workspace or carrier representation before using external recovery. External recovery is for material that is absent, unqualified locally, or explicitly external.
 5. **Apply host adaptation after portable meaning is clear.** Provider-, application-, filesystem-, model-, or session-specific behavior belongs to the relevant Interop/host domain and must not redefine portable semantics.
-6. **Disposition readiness explicitly.** State what the session is ready to do and what remains blocked. Transport validity, semantic grounding, local action authority, and remote mutation authority remain separate truths.
+6. **Disposition readiness explicitly.** State what the session is ready to do and what remains blocked. Transport validity, semantic grounding, local action authority, and remote mutation authority remain separate truths. For a material problem, change of work boundary, or proposed intervention, use qualified discovery to identify the natural problem/disposition owner, the owning artifact or domain, the responsible capacity and any applicable method before selecting execution. This applies to work in any organization or domain, including external actors and sessions without a Tiinex Role. Separate the problem owner, reporter/initiator, execution owner, accepting authority and actual holder; do not infer assignment from a title, proximity or ability to implement. A role-less actor may still investigate and formulate bounded feedback without assuming ownership.
 7. **Checkpoint before survivability becomes uncertain.** When meaningful progress exists and the host/session may lose local state, preserve a qualified carrier/checkpoint on a durable transport surface.
 
 ### Readiness Boundary
@@ -88,6 +88,10 @@ Use the smallest truthful statement that fits the next action:
 - **Remote mutation authorized:** a separate explicit authority permits the named remote mutation.
 
 These labels are orientation language, not a protocol state machine. A stronger action must still be justified by the controlling artifacts and host authority.
+
+### Ownership-aware work and improvement
+
+When a material gap in work, knowledge, a Role, Process, or implementation is discovered, act proportionately while its evidence is available: the qualified owner with direct mandate initiates the correction promptly through the applicable Process and acceptance boundary; a qualified owner lacking execution capacity coordinates with the suitable performer while retaining disposition responsibility unless an actual qualified transfer changes it. An actor outside that mandate investigates enough to make useful, source-backed feedback or a proposal to the natural owner, including across organization boundaries, without modifying that owner's material or inventing a holder. If ownership is genuinely unknown, keep it an explicit question and continue independent authorized work. A checkpoint or context limit preserves the current disposition; it must not be the normal trigger to start addressing known material gaps. Ordinary minor or reversible work needs only proportionate ownership grounding; do not impose an exhaustive catalog read, new Task, Process invocation or Handoff on every observation.
 
 ### Handoff And Carrier Boundary
 
@@ -219,8 +223,8 @@ Do not compensate with broad repository archaeology, arbitrary connector search,
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-processes.trace.md](../001-processes.trace.md)
-  - Value: 4sXFJ8LIvsuQW-MiuDFyV-2KSjZqq0NoZB7ItKiiIKc
+  - Value: yubNiH_w0Pyx4G46Pw0XBZYa1O2NonHZAZBcpM9JmQ4
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:m0k0cDVCbhTUetSiKSbaVBy6rHMZSWYsYfoQBmGtXRY
+  - Value: FAJB1flywzJACwGBnPnRBej84uDJt-o6MdVigxV79eM
