@@ -36,3 +36,45 @@ test('minimal Role scaffold composes with existing organization roles root witho
   const result=projectCompositeScaffoldPlan({parsedScaffolds:[role,organization],targetBound:true,existingEntries:[{path:'.topics/roles',kind:'directory'}]});
   assert.equal(result.status,'ready',JSON.stringify(result.findings));assert.equal(result.actions.filter(a=>a.path==='.topics/roles').length,1);assert.equal(result.actions.find(a=>a.path==='.topics/roles').action,'preserve');assert.equal(result.mutationPerformed,false);
 });
+
+
+test('cultivation puts recoverable progress at its natural work owner and reviews current knowledge continuously',async()=>{
+  const dir='.topics/.processes/knowledge-refinement';
+  const identify=await read(`${dir}/001-1-identify-reusable-knowledge-boundaries.trace.md`);
+  const materialize=await read(`${dir}/001-2-materialize-knowledge-and-source-basis.trace.md`);
+  const review=await read(`${dir}/001-3-review-independent-use-and-consolidation.trace.md`);
+  const entry=await read('.topics/.entries/what/knowledge-cultivation/001-cultivate-knowledge-entry.trace.md');
+  const mentor=await read('.topics/.entries/what/getting-started/001-1-1-1-1-1-1-1-1-1-1-1-getting-started-evidence-informed-work-selection.trace.md');
+  for(const text of [identify,materialize,review,entry,mentor]) assert.equal(canonicalC14nV2SelfState(text).state,'verified');
+  assert.match(identify,/existing qualified work area in the owning Workspace/);
+  assert.match(identify,/Do not copy knowledge into the work record/);
+  assert.match(identify,/do not manufacture one for an atomic completed operation/);
+  assert.match(materialize,/revisit any existing owner statements affected by the new knowledge/);
+  assert.match(materialize,/Never treat a progress record as an override/);
+  assert.match(materialize,/projected apply or reviewed apply after checking actual affected descendants/);
+  assert.match(materialize,/--remove <redundant-trace> --keep <retained-owner> --preflight/);
+  assert.match(materialize,/revise stale child meaning instead of merely refreshing its integrity/i);
+  assert.match(materialize,/without losing intended value is ordinary maintenance, not destructive Reduction/);
+  assert.match(review,/A smaller or unchanged Workspace may be the best result/);
+  assert.match(review,/Before each meaningful checkpoint, inspect the bounded delta/);
+  assert.match(review,/read the resulting owner in isolation/);
+  assert.match(entry,/unresolved stale current claim/);
+  assert.match(mentor,/supplied source material may warrant knowledge assimilation/);
+  assert.match(mentor,/Independently qualify the Target Entry/);
+});
+
+test('cultivation positively supports qualified retirement and actual use, without making deletion or phrase checks the goal',async()=>{
+ const entry=await read('.topics/.entries/what/knowledge-cultivation/001-cultivate-knowledge-entry.trace.md');
+ const review=await read('.topics/.processes/knowledge-refinement/001-3-review-independent-use-and-consolidation.trace.md');
+ assert.match(entry,/consolidate preserved value with Maintenance/i);
+ assert.match(entry,/when intentional historical loss is justified and qualified, use Reduction with exact recovery/);
+ assert.match(entry,/not separate operator goals or obligatory deletions/);
+ assert.match(entry,/revise the frontier, do not create a new progress Topic per internal batch/);
+ assert.match(entry,/local representative use can establish scoped readiness/);
+ assert.match(review,/integrate the change into the current body rather than appending another layer/);
+ assert.match(review,/independently of open questions elsewhere, final receiver evaluation, or whether original acquisitions may be retired/);
+ assert.match(entry,/unreviewed or unauthorized destructive Reduction/);
+ assert.match(review,/derive an answer without preselected expected clauses or answers/);
+ assert.match(review,/Phrase-presence checks support fidelity regression only, not use/);
+ assert.match(review,/do not infer completion from status or retire unresolved work/);
+});

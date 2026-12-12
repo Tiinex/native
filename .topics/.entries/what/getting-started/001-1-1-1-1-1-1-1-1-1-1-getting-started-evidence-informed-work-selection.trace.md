@@ -82,8 +82,8 @@
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-1-1-1-1-1-1-1-1-1-getting-started-evidence-informed-work-selection.trace.md](001-1-1-1-1-1-1-1-1-1-getting-started-evidence-informed-work-selection.trace.md)
-  - Value: RGBEC190pWvLULiPrsvoDKOebBHls_ZCu9fklvB-RYc
+  - Value: 6_lHwLf9qywju27u3v3h57I50vzClns4g1frRBCCnDg
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value: cI0JzjZd30wUi6rKX_cPn7hiZll33TVGptmYB43nJyc
+  - Value: uAK19ULhwV9372EKlCjHbM8MVeLvcAihRKsiN3CO73Y
