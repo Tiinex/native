@@ -105,8 +105,8 @@ Every material source used for the bounded grounding has an explicit qualified p
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-1-1-qualify-required-material-and-applicable-guidance.trace.md](001-1-1-qualify-required-material-and-applicable-guidance.trace.md)
-  - Value: ovjL3vld_DxLW6tTeg4viRR8aMbpT8f6lKQJDcW0rSQ
+  - Value: liTVD79X0i3h0A6cqZvXz4y7pH711M8mfz8oRRbfuyY
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:Z9zpCUf-zuHa0NoYh9a998ztMVoxbdoeu9iH-B6TLtQ
+  - Value:0GkLVpWULJSmZA7soGzTUZdRzL5CNTkPU7_684TzphU

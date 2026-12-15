@@ -102,8 +102,8 @@
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-session-grounding-and-continuity-process.trace.md](001-session-grounding-and-continuity-process.trace.md)
-  - Value: FAJB1flywzJACwGBnPnRBej84uDJt-o6MdVigxV79eM
+  - Value: MHQ3jCzedeL4jPFGgge-dgQalEclnZ8IZdsBTGXai1o
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:x5oDjn0nasK3EtsHEwKAvDqoyYb2RaQyFTnDt6mlY3Q
+  - Value:SLwh6DhbcJGSKmVs36Ypgc2NUvCSq7VGDfp-bngADfc

@@ -128,8 +128,8 @@ A complete checkpoint of ongoing work and a completed receiver deliverable can h
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-2-1-1-1-1-transfer-responsibility-artifact-first.trace.md](001-2-1-1-1-1-transfer-responsibility-artifact-first.trace.md)
-  - Value: t9nJtc6_jwE4PdNiGgZKoS0Y2o1-fkn_95Hc-dwzr38
+  - Value: CDC0c37manL2NvxX20mg6pwyvvL2CKRuDROTrRdLvfI
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value: HB0B9Snph3BXgX1z7jfKJQ9PR-3gm8BhWKw0TRsjZwE
+  - Value: 6c_aiUgFlVHWL5tqowqhSvij05DJlSfjNpVm6fcNm7Q

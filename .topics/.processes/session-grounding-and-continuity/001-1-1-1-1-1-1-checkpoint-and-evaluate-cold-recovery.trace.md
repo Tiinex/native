@@ -106,8 +106,8 @@ The bounded state can be recovered from qualified durable material without conve
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-1-1-1-1-1-transfer-responsibility-artifact-first.trace.md](001-1-1-1-1-1-transfer-responsibility-artifact-first.trace.md)
-  - Value: Jb93hzm35fOsUgejSiFHrQcRgbKxDhtdS-B4A1mT_pk
+  - Value: 04bqX98JFDCpKkTyJr6uSrh-SX8w4diH6adqUxHam-w
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:HpHHTKqDUnDlCZ3vDlKfQf7qVF9xsLVh38Dxsp3U0XU
+  - Value:0kQTrgcRnc9YPWRkf6F5cm4VaIpsrpmBSEh3sB4XuBc

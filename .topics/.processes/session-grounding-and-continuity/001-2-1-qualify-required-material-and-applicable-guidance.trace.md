@@ -102,8 +102,8 @@
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-2-establish-the-entry-boundary.trace.md](001-2-establish-the-entry-boundary.trace.md)
-  - Value: x5oDjn0nasK3EtsHEwKAvDqoyYb2RaQyFTnDt6mlY3Q
+  - Value: SLwh6DhbcJGSKmVs36Ypgc2NUvCSq7VGDfp-bngADfc
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:9bJAWnrqJt7t81oArLAkDIeErqaH2Sl9fIUhkCW79HY
+  - Value:CUKS4FfBDxJXCeKM3HdKojvyBVkOY0GST7E2KeIpgR8

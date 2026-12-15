@@ -78,3 +78,14 @@ test('cultivation positively supports qualified retirement and actual use, witho
  assert.match(review,/Phrase-presence checks support fidelity regression only, not use/);
  assert.match(review,/do not infer completion from status or retire unresolved work/);
 });
+
+test('large source cultivation keeps coverage current without a permanent duplicate audit or source archive',async()=>{
+ const entry=await read('.topics/.entries/what/knowledge-cultivation/001-cultivate-knowledge-entry.trace.md');
+ const review=await read('.topics/.processes/knowledge-refinement/001-3-review-independent-use-and-consolidation.trace.md');
+ assert.match(entry,/Do not turn finished portions into another exhaustive audit/);
+ assert.match(entry,/Retain substantive knowledge and necessary evidence even when larger than the acquisition/);
+ assert.match(review,/Coverage accounting happens during materialization, not as a second mandatory clause-by-clause deliverable/);
+ assert.match(review,/leaving exact unresolved ranges and next useful work/);
+ assert.match(review,/Do not re-review closed ranges unless a concrete changed claim/);
+ assert.match(review,/Preserve independently valuable evidence and required dependencies/);
+});

@@ -106,8 +106,8 @@
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-2-1-1-resolve-carried-sources-before-recovery.trace.md](001-2-1-1-resolve-carried-sources-before-recovery.trace.md)
-  - Value: f9pIEPMMtknQSLDNdwtm7ViZ97D5duzDf80V4tITtPs
+  - Value: PgO8rvKrDZY0yDi0ySxlA2H0xwO82aE3udSWovw1Qdc
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value: Z9ELhe3r2eKRfFsH6DPs-5_Wms2h74bFYoAddM_F2SE
+  - Value: Z9mDZOD7NOMZxVr5y1nkZhVQ5GDHsTFDUeDnsqA7Z78

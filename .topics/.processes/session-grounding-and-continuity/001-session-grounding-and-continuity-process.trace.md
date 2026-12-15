@@ -194,13 +194,15 @@ An explicit custom filename remains valid when a human or integration intentiona
 
 Matching numbers, directory placement, package dimensions, chronology, or arrival order do not establish another relationship. Filename convention should therefore be taught and defaulted by Tiinex first-party tooling/LLMs, but not promoted into validation authority that forbids deliberate human naming.
 
+Before creating or relocating material, qualify the actual final name and destination, including numeric dimension, each slug, asset sequence, collision suffix, and extension. Files from one context may share a dimension without sharing the same length budget: qualify every intended member, not only its Trace. Prefer a new directory-local Major dimension when continued numbering consumes the portable name budget; preserve the real semantic Parent, original bytes and historical recovery. Use the same qualified new dimension for related new material. If existing members already occupy a dimension, do not silently split, rename or truncate them to make a later asset fit: reconsider the slug/destination or use qualified relocation of the affected context. Actual destination limits are an output constraint, not a new semantic naming authority. Earlier advice is not a fixed lineage-depth limit.
+
 ### Checkpoint Boundary
 
 A useful checkpoint preserves enough qualified material and routing information that a cold successor can recover the bounded state without reconstructing it from conversational chronology.
 
 Checkpoint frequency is driven by survivability risk and meaningful progress, not by a fixed message count. A host adaptation may define stricter practical triggers.
 
-Ordinary progress continues within the current carrier major. A carrier **major** is reserved for a stable checkpoint whose bounded state has already reached the acceptance/disposition needed to be commit/push-ready and suitable for handoff, closure, or starting a new work bullet. A major label does not create acceptance; it records an already-qualified stable progression boundary.
+Ordinary progress continues within the current carrier major. A carrier **major** is reserved for a stable checkpoint whose bounded state has already reached the acceptance/disposition needed to be commit/push-ready and suitable for handoff, closure, or starting a new work bullet. A major label does not create acceptance; it records an already-qualified stable progression boundary. A necessary portability rollover is a distinct transport-only exception: if the next complete carrier name would exceed (or approach) the practical output budget, qualify a new carrier Major with its exact predecessor, complete required recovery closure and explicit portability reason. Keep the actual open or partial disposition and do not claim acceptance, completion, publication or a new Task merely to shorten a name. Check the actual route label, extension and collision suffix before delivery. A shorter transport destination may solve a path-length problem without changing lineage.
 
 For ordinary recovery/commit checkpoints that continue one carrier prefix, preserve the qualified parent carrier profile and its complete Workspace set instead of silently dropping unchanged Workspaces. An intentionally bounded specialist/delegation carrier may carry a smaller declared scope, but that is a distinct bounded transport purpose and must not masquerade as the full recovery checkpoint for the continuing prefix. Workspace-set contraction is an explicit scope/profile change, not ordinary progression.
 
@@ -227,4 +229,4 @@ Do not compensate with broad repository archaeology, arbitrary connector search,
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value: FAJB1flywzJACwGBnPnRBej84uDJt-o6MdVigxV79eM
+  - Value: MHQ3jCzedeL4jPFGgge-dgQalEclnZ8IZdsBTGXai1o

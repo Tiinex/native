@@ -102,8 +102,8 @@
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: [001-2-1-1-1-apply-target-adaptation-and-disposition-readiness.trace.md](001-2-1-1-1-apply-target-adaptation-and-disposition-readiness.trace.md)
-  - Value: Z9ELhe3r2eKRfFsH6DPs-5_Wms2h74bFYoAddM_F2SE
+  - Value: Z9mDZOD7NOMZxVr5y1nkZhVQ5GDHsTFDUeDnsqA7Z78
 
 - [sha256-base64url-c14n-v2](https://github.com/Tiinex/docs/blob/3988951208eb9a8926e84ab42625d4b42fa00c2d/.topics/.validators/sha256-base64url-c14n-v2.validator.md)
   - Towards: self
-  - Value:t9nJtc6_jwE4PdNiGgZKoS0Y2o1-fkn_95Hc-dwzr38
+  - Value:CDC0c37manL2NvxX20mg6pwyvvL2CKRuDROTrRdLvfI
